@@ -1,0 +1,11 @@
+{
+  "site_name": "纯净装机箱",
+  "site_url": "https://chunjing-pc-toolkit.pages.dev",
+  "site_toolkit_url": "https://chunjing-pc-toolkit.pages.dev/#toolkit",
+  "account_name": "待填写你的小红书/闲鱼统一账号名",
+  "quark_url": "",
+  "quark_code": "",
+  "baidu_url": "",
+  "baidu_code": "",
+  "cta_comment": "在拿到 GitHub 渠道报备后的夸克/百度网盘推广链接后，填入上方 quark_url / quark_code / baidu_url / baidu_code 以及 account_name，然后运行 `node tools/sync-guide.mjs --refresh-cta` 即可一键刷新 README.md 与所有 guides/*.md 的底部转化模块。留空时默认自动承接到已报备的独立站工具包页，零流量浪费。"
+}
